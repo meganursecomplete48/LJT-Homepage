@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-# Junteng Liu
-
 First-year PhD candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. My research focuses on natural language processing and machine learning. I graduated from Shanghai Jiao Tong University in June 2024.
 
 ## Research Interests
